@@ -1,0 +1,39 @@
+{
+  "id": "nama-panel",
+  "name": "Nama Sushi – Panel administratora",
+  "short_name": "Panel",
+  "description": "Panel administratora Nama Sushi",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0f1a1a",
+  "theme_color": "#0f1a1a",
+  "icons": [
+    {
+      "src": "../ikony/panel-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../ikony/panel-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../ikony/panel-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "../ikony/panel-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
